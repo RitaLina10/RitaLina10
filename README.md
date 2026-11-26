@@ -38,6 +38,7 @@ Estou aprendendo **Inteligência Artificial** na prática: uso IA no desenvolvim
 | **🛡️ Proteção do DWAgent** | Mantém o acesso remoto (DWAgent) sempre ativo no Windows e exige senha para desativar ou desinstalar | PowerShell |
 | **🖥️ PB Remote** | Acesso remoto da PB Tecnologia (baseado no RustDesk): controle de computadores por ID e senha, transferência de arquivos, chat e servidor próprio | Rust · Flutter · Dart |
 | **🧪 PB Gases** | Controle e rastreabilidade de cilindros de gases industriais e medicinais: QR, lotes com liberação assinada, app de campo offline, NF-e, LGPD e instaladores para Windows e Android | Python · FastAPI · JavaScript · Java (Android) |
+| **🧟 Karma Survival** | Jogo de sobrevivência top-down no navegador, solo ou multiplayer: fome, sede, medicina com ferimentos e doenças, perícias, loot por tier, zumbis, veículos com peças e dano, elétricos com estações solares e eólicas, grupos, fogo amigo configurável e admin de servidor | TypeScript · Phaser 3 · Colyseus · Node.js |
 | **🌐 Sites da PB Tecnologia** | Sites institucionais da PB Tecnologia e do PB IPTV | HTML · CSS · JavaScript |
 
 ---
