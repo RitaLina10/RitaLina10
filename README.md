@@ -28,18 +28,31 @@ Estou aprendendo **Inteligência Artificial** na prática: uso IA no desenvolvim
 
 ## 🚀 Projetos
 
+### 🚗 PB Simulados CNH — código aberto
+
+App Android leve (≈65 KB) com simulados da prova de legislação da CNH, baseados no Código de Trânsito Brasileiro. Modo no formato da prova do Detran-MG (30 questões, aprovação com 20 acertos), níveis Fácil, Médio e Difícil, e cada resposta cita o artigo da lei.
+
+[![Baixar APK](https://img.shields.io/badge/Baixar_APK-v1.0-2D9CFF?style=for-the-badge&logo=android&logoColor=white)](https://github.com/RitaLina10/PBSimuladosCNH/releases/latest/download/PBSimuladosCNH.apk)
+[![Repositório](https://img.shields.io/badge/C%C3%B3digo-PBSimuladosCNH-F5B623?style=for-the-badge&logo=github&logoColor=black)](https://github.com/RitaLina10/PBSimuladosCNH)
+[![Site](https://img.shields.io/badge/Site-pbsimuladoscnh.pbtecnologia.com-0A0F1A?style=for-the-badge)](https://pbsimuladoscnh.pbtecnologia.com)
+
+### 🔒 Projetos privados
+
 | Projeto | Descrição | Tecnologias |
 |---|---|---|
-| **📺 PH IPTV — Android** | Player IPTV para celulares e TVs Android | Flutter · Dart |
-| **📺 PH IPTV — Samsung Tizen** | Player IPTV para Smart TVs Samsung Tizen (2018+) | JavaScript · Tizen |
+| **📺 PB IPTV — Android** | Player IPTV para celulares e TVs Android | Flutter · Dart |
+| **📺 PB IPTV — Samsung Tizen** | Player IPTV para Smart TVs Samsung Tizen, na loja Samsung e em modo desenvolvedor | JavaScript · Tizen |
+| **💳 PB IPTV — Licenças** | Site, licenças e pagamentos pelo Mercado Pago do PB IPTV | PHP · Cloudflare |
 | **🎧 Helpdesk** | Sistema de chamados de TI para empresas, com painel de atendimento, relatórios e controle por setor | React · Node.js · PostgreSQL · Docker |
 | **💽 PH Gerenciamento de Partições** | Gerenciador de partições para Windows e Windows Server: redimensiona, move e realoca espaço não alocado com simulação antes de aplicar | Python · Tkinter · PowerShell |
 | **🤖 Agente de Vendas** | Agente de vendas automatizado no WhatsApp, com atendimento assistido por IA | TypeScript · Node.js · Claude |
 | **🛡️ Proteção do DWAgent** | Mantém o acesso remoto (DWAgent) sempre ativo no Windows e exige senha para desativar ou desinstalar | PowerShell |
 | **🖥️ PB Remote** | Acesso remoto da PB Tecnologia (baseado no RustDesk): controle de computadores por ID e senha, transferência de arquivos, chat e servidor próprio | Rust · Flutter · Dart |
 | **🧪 PB Gases** | Controle e rastreabilidade de cilindros de gases industriais e medicinais: QR, lotes com liberação assinada, app de campo offline, NF-e, LGPD e instaladores para Windows e Android | Python · FastAPI · JavaScript · Java (Android) |
-| **🧟 Karma Survival** | Jogo de sobrevivência top-down no navegador, solo ou multiplayer: fome, sede, medicina com ferimentos e doenças, perícias, loot por tier, zumbis, veículos com peças e dano, elétricos com estações solares e eólicas, grupos, fogo amigo configurável e admin de servidor | TypeScript · Phaser 3 · Colyseus · Node.js |
-| **🌐 Sites da PB Tecnologia** | Sites institucionais da PB Tecnologia e do PB IPTV | HTML · CSS · JavaScript |
+| **🥩 Tipificação FP** | App de tipificação de carcaças bovinas (Frigorífico na Prática) | TypeScript |
+| **🎮 Karma Survival** | Jogo de sobrevivência top-down no navegador, solo ou multiplayer, com fome, sede, ferimentos, loot, zumbis, veículos e energia solar e eólica | TypeScript · Phaser 3 · Colyseus · Node.js |
+| **✉️ PB Mailflare** | E-mail da PB Tecnologia (mail.pbtecnologia.com) | TypeScript · Cloudflare |
+| **🌐 Sites da PB Tecnologia** | Sites institucionais da PB Tecnologia | HTML · CSS · JavaScript |
 
 ---
 
