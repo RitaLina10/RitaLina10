@@ -28,7 +28,7 @@ Estou aprendendo **Inteligência Artificial** na prática: uso IA no desenvolvim
 
 ## 🚀 Projetos
 
-### 🚗 PB Simulados CNH — código aberto
+### 🚗 PB Simulados CNH — código aberto · publicado em 01/12/2026
 
 App Android leve (≈65 KB) com simulados da prova de legislação da CNH, baseados no Código de Trânsito Brasileiro. Modo no formato da prova do Detran-MG (30 questões, aprovação com 20 acertos), níveis Fácil, Médio e Difícil, e cada resposta cita o artigo da lei.
 
@@ -36,23 +36,23 @@ App Android leve (≈65 KB) com simulados da prova de legislação da CNH, basea
 [![Repositório](https://img.shields.io/badge/C%C3%B3digo-PBSimuladosCNH-F5B623?style=for-the-badge&logo=github&logoColor=black)](https://github.com/RitaLina10/PBSimuladosCNH)
 [![Site](https://img.shields.io/badge/Site-pbsimuladoscnh.pbtecnologia.com-0A0F1A?style=for-the-badge)](https://pbsimuladoscnh.pbtecnologia.com)
 
-### 🔒 Projetos privados
+### 🔒 Projetos privados (do mais recente ao mais antigo)
 
-| Projeto | Descrição | Tecnologias |
-|---|---|---|
-| **📺 PB IPTV — Android** | Player IPTV para celulares e TVs Android | Flutter · Dart |
-| **📺 PB IPTV — Samsung Tizen** | Player IPTV para Smart TVs Samsung Tizen, na loja Samsung e em modo desenvolvedor | JavaScript · Tizen |
-| **💳 PB IPTV — Licenças** | Site, licenças e pagamentos pelo Mercado Pago do PB IPTV | PHP · Cloudflare |
-| **🎧 Helpdesk** | Sistema de chamados de TI para empresas, com painel de atendimento, relatórios e controle por setor | React · Node.js · PostgreSQL · Docker |
-| **💽 PH Gerenciamento de Partições** | Gerenciador de partições para Windows e Windows Server: redimensiona, move e realoca espaço não alocado com simulação antes de aplicar | Python · Tkinter · PowerShell |
-| **🤖 Agente de Vendas** | Agente de vendas automatizado no WhatsApp, com atendimento assistido por IA | TypeScript · Node.js · Claude |
-| **🛡️ Proteção do DWAgent** | Mantém o acesso remoto (DWAgent) sempre ativo no Windows e exige senha para desativar ou desinstalar | PowerShell |
-| **🖥️ PB Remote** | Acesso remoto da PB Tecnologia (baseado no RustDesk): controle de computadores por ID e senha, transferência de arquivos, chat e servidor próprio | Rust · Flutter · Dart |
-| **🧪 PB Gases** | Controle e rastreabilidade de cilindros de gases industriais e medicinais: QR, lotes com liberação assinada, app de campo offline, NF-e, LGPD e instaladores para Windows e Android | Python · FastAPI · JavaScript · Java (Android) |
-| **🥩 Tipificação FP** | App de tipificação de carcaças bovinas (Frigorífico na Prática) | TypeScript |
-| **🎮 Karma Survival** | Jogo de sobrevivência top-down no navegador, solo ou multiplayer, com fome, sede, ferimentos, loot, zumbis, veículos e energia solar e eólica | TypeScript · Phaser 3 · Colyseus · Node.js |
-| **✉️ PB Mailflare** | E-mail da PB Tecnologia (mail.pbtecnologia.com) | TypeScript · Cloudflare |
-| **🌐 Sites da PB Tecnologia** | Sites institucionais da PB Tecnologia | HTML · CSS · JavaScript |
+| Projeto | Publicado | Descrição | Tecnologias |
+|---|---|---|---|
+| **🥩 Tipificação FP** | 01/12/2026 | App de tipificação de carcaças bovinas (Frigorífico na Prática) | TypeScript |
+| **🎮 Karma Survival** | 26/11/2026 | Jogo de sobrevivência top-down no navegador, solo ou multiplayer, com fome, sede, ferimentos, loot, zumbis, veículos e energia solar e eólica | TypeScript · Phaser 3 · Colyseus · Node.js |
+| **🖥️ PB Remote** | 18/11/2026 | Acesso remoto da PB Tecnologia (baseado no RustDesk): controle de computadores por ID e senha, transferência de arquivos, chat e servidor próprio | Rust · Flutter · Dart |
+| **🧪 PB Gases** | 17/11/2026 | Controle e rastreabilidade de cilindros de gases industriais e medicinais: QR, lotes com liberação assinada, app de campo offline, NF-e, LGPD e instaladores para Windows e Android | Python · FastAPI · JavaScript · Java (Android) |
+| **✉️ PB Mailflare** | 16/11/2026 | E-mail da PB Tecnologia (mail.pbtecnologia.com) | TypeScript · Cloudflare |
+| **🌐 Sites da PB Tecnologia** | 16/11/2026 | Sites institucionais da PB Tecnologia | HTML · CSS · JavaScript |
+| **🛡️ Proteção do DWAgent** | 13/11/2026 | Mantém o acesso remoto (DWAgent) sempre ativo no Windows e exige senha para desativar ou desinstalar | PowerShell |
+| **💳 PB IPTV — Licenças** | 06/11/2026 | Site, licenças e pagamentos pelo Mercado Pago do PB IPTV | PHP · Cloudflare |
+| **💽 PH Gerenciamento de Partições** | 05/11/2026 | Gerenciador de partições para Windows e Windows Server: redimensiona, move e realoca espaço não alocado com simulação antes de aplicar | Python · Tkinter · PowerShell |
+| **🤖 Agente de Vendas** | 05/11/2026 | Agente de vendas automatizado no WhatsApp, com atendimento assistido por IA | TypeScript · Node.js · Claude |
+| **📺 PB IPTV — Android** | 05/11/2026 | Player IPTV para celulares e TVs Android | Flutter · Dart |
+| **📺 PB IPTV — Samsung Tizen** | 05/11/2026 | Player IPTV para Smart TVs Samsung Tizen, na loja Samsung e em modo desenvolvedor | JavaScript · Tizen |
+| **🎧 Helpdesk** | 03/11/2026 | Sistema de chamados de TI para empresas, com painel de atendimento, relatórios e controle por setor | React · Node.js · PostgreSQL · Docker |
 
 ---
 
